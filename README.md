@@ -161,6 +161,11 @@ View Project → <a href="https://github.com/Amir-Nuredin/Active-Directory-Group
 </a> <a href="https://www.credly.com/badges/8de1097b-3b2b-4d38-bb5e-ffe8ffba0d2b/linked_in_profile" target="_blank">
   <img src="https://img.shields.io/badge/-CompTIA%20A%2B-EA0028?&style=for-the-badge&logo=comptia&logoColor=white" />
 </a>
+<a href="https://www.credly.com/earner/earned/badge/c6b4bf5d-c743-4117-bce2-c95bf77d8160" target="_blank">
+  <img src="https://img.shields.io/badge/-CompTIA%20Cloud%2B-EA0028?&style=for-the-badge&logo=comptia&logoColor=white" />
+  
+
+
 
 
 
