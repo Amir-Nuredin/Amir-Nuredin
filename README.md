@@ -115,6 +115,7 @@ View Project → <a href="https://github.com/Amir-Nuredin/Active-Directory-Group
 
 - <a href="https://github.com/Amir-Nuredin/Active-Directory-Homelab-Deploying-a-Domain-Controller-Joining-Clients">Active Directory Homelab: Deploying a Domain Controller and Joining Clients.</a>
 - <a href="https://github.com/Amir-Nuredin/Active-Directory-Group-Policy-Secure-File-Sharing-Project">Active Directory Group Policy and Secure File Sharing Project.</a>
+- <a href="https://github.com/Amir-Nuredin/Enterprise-Active-Directory-DNS-Windows-DHCP">Enterprise Active Directory DNS & Windows DHCP Project.</a>
 - <a href="https://github.com/Amir-Nuredin/Endpoint-Monitoring-with-Sysmon">Endpoint Monitoring with Sysmon: Windows Event Log Analysis & Threat Detection</a>
 
 ### ⚙️ Application Security
